@@ -1,0 +1,17 @@
+# lily-x-post-reader
+
+> Read public X (Twitter) posts, threads, and profiles without an API key, login, or cookies. Agent-neutral skill with a Claude Code plugin wrapper and a Grok Build adapter.
+
+## Skill
+
+- [Canonical skill](skills/lily-x-post-reader/SKILL.md): when to use it, can/cannot, usage, fallback routes, safety notes.
+- [Script](skills/lily-x-post-reader/scripts/x_read.py): `read`, `replies`, and `profile` subcommands; Python 3 standard library only; JSON output; exit code 3 when every route fails.
+
+## Install
+
+- [README](README.md): Claude Code plugin trial, manual skill copy, usage examples, layout.
+- [Grok Build adapter](adapters/grok-build/README.md): copy the canonical skill folder into `.grok/skills/` (project) or `~/.grok/skills/` (user); discovery verified on Grok Build 2.0.25 (2026-12-22).
+
+## History
+
+- [CHANGELOG](CHANGELOG.md): version history.

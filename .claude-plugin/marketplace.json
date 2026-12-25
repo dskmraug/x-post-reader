@@ -1,0 +1,1 @@
+{"description":"Skills by Daisuke Mori.","name":"lily-skills","owner":{"name":"Daisuke Mori"},"plugins":[{"description":"Read public X posts, threads, and profiles without an API key, login, or cookies.","name":"lily-x-post-reader","source":"./"}]}
